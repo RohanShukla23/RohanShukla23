@@ -53,11 +53,11 @@ open to:    c/o 2027 new grad roles, cool collabs, open source
 
 ### select past work
 
-🔬 **Neuromorphic Computing Research** — simulated road hazards for testing self-driving car vision, regular cameras vs. event cameras (UCSC)
+🔬 **Neuromorphic Computing Research**: simulated road hazards for testing self-driving car vision, regular cameras vs. event cameras (UCSC)
 
-📈 **Simple Strategies** — a web app for learning trading strategies and backtesting them, built with a team of five
+📈 **Simple Strategies**: a web app for learning trading strategies and backtesting them, built with a team of five
 
-🧑‍🏫 **Tutoring** — helped UCSC students learn C, Unix, and how to hunt down memory bugs
+🧑‍🏫 **Tutoring**: helped UCSC students learn C, Unix, and how to hunt down memory bugs
 
 ---
 
