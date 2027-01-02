@@ -6,7 +6,7 @@ cs @ ucsc (stats minor) · class of 2027 · bay area (born & raised!)
 
 I like building backend systems, tinkering with ML pipelines, and picking up new skills. Last summer I interned at LinkedIn, where I built an LLM pipeline that digs into customer support issues and figures out what went wrong. Lately I've been fiddling with Claude Code and Docker, and learning about NLP and distributed systems.
 
-I also like going to the gym, reading nordic noir, or playing a sport. Big fan of the X-Men (Cyclops and Magneto especially).
+I also like going to the gym and reading Nordic noir (Lars Kepler especially).
 
 ```yaml
 currently:  in the lab
